@@ -4,7 +4,7 @@
 Generator de Coduri este o aplicatie desktop conceputa pentru crearea rapida si securizata de identificatori aleatorii unici. Sistemul este utilizat pentru generarea in masa a codurilor de validare pentru produse comerciale, bilete electronice sau campanii promotionale, oferind o solutie eficienta impotriva duplicarii datelor.
 
 ## Autor
-* Student (Varianta 19)
+* Savca Vladislav (Varianta 19)
 
 ## Structura folderelor
 * `documentatie/` — Specificatii tehnice, managementul riscurilor si planificarea proiectului
