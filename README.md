@@ -21,3 +21,6 @@ Generator de Coduri este o aplicatie desktop conceputa pentru crearea rapida si 
 * Previzualizare in timp real intr-o zona de text securizata si ne-editabila
 * Export automat si rapid al datelor in fisiere de tip .txt
 * Resetarea completa a interfetei pentru o noua sesiune de operare
+
+## Modul suplimentar
+* Integrarea barei de cautare pentru verificarea rapida a codurilor unice.
